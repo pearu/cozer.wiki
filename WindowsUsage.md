@@ -6,8 +6,7 @@ Finally, to grap/update COZER program from its GitHub repository, see below.
 
 # Installation #
 
-Below follows detailed instructions how I recently (July 2012) set up COZER
-under Windows 7:
+Below follows detailed instructions on how I recently (July 2020) set up COZER under Windows 10:
 
   * Download [Python 2.7](http://python.org/ftp/python/2.7.3/python-2.7.3.msi), run to install.
   * Download [wxPython](http://downloads.sourceforge.net/wxpython/wxPython2.8-win32-unicode-2.8.12.1-py27.exe), run to install.
