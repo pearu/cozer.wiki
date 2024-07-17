@@ -432,10 +432,10 @@ July 21, 15:30
 --------------------------------------------------------------------------------
 OSY-400 Heat 4
 TBD
-Price Giving Ceremony at 17:00
+Price Giving Ceremony at 17:30
 --------------------------------------------------------------------------------
 
-July 21, 17:00
+July 21, 17:30
 --------------------------------------------------------------------------------
 Price Giving Ceremony
 U.I.M. World Championship OSY-400, U.I.M. World Championship GT-30, U.I.M. European Championship F-125, Estonian Championship II round GT-15
