@@ -1,6 +1,48 @@
 LED ekraanil on kolm rida. Järgnevas on toodud nende kolme rea sisu, mis aktiveeruvad ette antud kellaajal. TBD tähendab, et selle rea sisu sõltub võistlustulemustest. Kolmas rida on väiksema fondiga ja see on mõeldud tulevaste sündmuste näitamiseks.
 
 ```
+July 18, 07:00
+--------------------------------------------------------------------------------
+Testing 1 ...
+U.I.M. World Championship OSY-400, U.I.M. World Championship GT-30, U.I.M. European Championship F-125, Estonian Championship II round GT-15
+The event starts tomorrow.
+--------------------------------------------------------------------------------
+
+July 18, 07:01
+--------------------------------------------------------------------------------
+GT-15 Drivers
+4: PAUL RICHARD LAUR - EST, 6: MARKUS KOIT - EST, 8: TRISTAN KOIT - EST, 9: ALFRED RAADIK - EST, 19: HĒRA BIETE, 33: OLIVER LÄÄNE, 38: ROBIN LÄÄNE - EST, 44: KEVIN SILLAOTS - EST, 54: TONI KADE, 69: JOOSEP PETERSON - EST, 90: LUCAS TAURÉN
+The event starts tomorrow.
+--------------------------------------------------------------------------------
+
+July 18, 07:02
+--------------------------------------------------------------------------------
+GT-30 Drivers
+7: KÄROL SOODLA - EST, 19: RENE SUUK - EST, 20: DINIJA IVANOVA - LAT, 21: KRZYSZTOF GAJEWSKI, 24: NICO GUSTAVSON, 26: ERIK SUUK - EST, 29: OLIVER HORNTVEDT, 47: MANTAS KULCINAVICIUS - LAT, 50: MARCIN KOCIUCKI, 60: MIKAEL BENGTSSON - SWE, 61: ENDIJS BOKIS, 65: ADRIAN OSTBY - NOR, 77: KARLIS DEGAINIS - LAT, 91: RAUNO PEET - EST, 92: JENNI RANTALA
+The event starts tomorrow.
+--------------------------------------------------------------------------------
+
+July 18, 07:03
+--------------------------------------------------------------------------------
+F-125 Drivers
+10: HENRYK SYNORACKI, 12: THOMAS MANTRIPP - GBR, 21: MATTIA CALŽOLARI, 22: JOONAS LEMBER - EST, 25: SEBASTIAN KECINSKI - POL, 27: DANIELE GHIRALDI, 30: THOMAS TRABITŽSCH - GER, 44: KRISTERS MUSTS - LAT, 52: MICHAŁ KAUSA - POL, 62: LADISLAV HERBANSKY - SVK, 71: JURI SUVOROV, 76: RASMUS LAURIK - EST, 85: KRISTAPS STURIS - LAT, 91: TOBIAS WAHLSTEN
+The event starts tomorrow.
+--------------------------------------------------------------------------------
+
+July 18, 07:04
+--------------------------------------------------------------------------------
+OSY-400 Drivers
+7: KÄROL SOODLA - EST, 11: PHILIPP ZEIBIG, 19: RENE SUUK - EST, 22: AKOS KASZA - HUN, 24: BARTOSZ ROCHOWIAK, 26: MARTINA BARBARINI - ITA, 27: FRANŽ TROGLIO, 28: BARBARA NIKOLETT BAZINSKA - SVK, 29: CEZARY STRUMNIK - POL, 37: JAMES BOWMAN, 39: SIXTEN ERIKSSON, 43: ARVYDAS DRANSEIKA - LIT, 62: MIROSLAV BAZINSKY - SVK, 65: JORIS GUŽĖ, 88: JAAN ERIK BRANNO - EST, 94: MICHAL POŽNIAK - POL
+The event starts tomorrow.
+--------------------------------------------------------------------------------
+
+July 18, 07:05
+--------------------------------------------------------------------------------
+Drivers All
+F-125 drivers:: 10: HENRYK SYNORACKI, 12: THOMAS MANTRIPP - GBR, 21: MATTIA CALŽOLARI, 22: JOONAS LEMBER - EST, 25: SEBASTIAN KECINSKI - POL, 27: DANIELE GHIRALDI, 30: THOMAS TRABITŽSCH - GER, 44: KRISTERS MUSTS - LAT, 52: MICHAŁ KAUSA - POL, 62: LADISLAV HERBANSKY - SVK, 71: JURI SUVOROV, 76: RASMUS LAURIK - EST, 85: KRISTAPS STURIS - LAT, 91: TOBIAS WAHLSTEN     GT-15 drivers:: 4: PAUL RICHARD LAUR - EST, 6: MARKUS KOIT - EST, 8: TRISTAN KOIT - EST, 9: ALFRED RAADIK - EST, 19: HĒRA BIETE, 33: OLIVER LÄÄNE, 38: ROBIN LÄÄNE - EST, 44: KEVIN SILLAOTS - EST, 54: TONI KADE, 69: JOOSEP PETERSON - EST, 90: LUCAS TAURÉN     GT-30 drivers:: 7: KÄROL SOODLA - EST, 19: RENE SUUK - EST, 20: DINIJA IVANOVA - LAT, 21: KRZYSZTOF GAJEWSKI, 24: NICO GUSTAVSON, 26: ERIK SUUK - EST, 29: OLIVER HORNTVEDT, 47: MANTAS KULCINAVICIUS - LAT, 50: MARCIN KOCIUCKI, 60: MIKAEL BENGTSSON - SWE, 61: ENDIJS BOKIS, 65: ADRIAN OSTBY - NOR, 77: KARLIS DEGAINIS - LAT, 91: RAUNO PEET - EST, 92: JENNI RANTALA     OSY-400 drivers:: 7: KÄROL SOODLA - EST, 11: PHILIPP ZEIBIG, 19: RENE SUUK - EST, 22: AKOS KASZA - HUN, 24: BARTOSZ ROCHOWIAK, 26: MARTINA BARBARINI - ITA, 27: FRANŽ TROGLIO, 28: BARBARA NIKOLETT BAZINSKA - SVK, 29: CEZARY STRUMNIK - POL, 37: JAMES BOWMAN, 39: SIXTEN ERIKSSON, 43: ARVYDAS DRANSEIKA - LIT, 62: MIROSLAV BAZINSKY - SVK, 65: JORIS GUŽĖ, 88: JAAN ERIK BRANNO - EST, 94: MICHAL POŽNIAK - POL
+The event starts tomorrow.
+--------------------------------------------------------------------------------
+
 July 19, 08:00
 --------------------------------------------------------------------------------
 Welcome to Tallinn!
@@ -33,14 +75,21 @@ July 19, 20:30
 --------------------------------------------------------------------------------
 Have a pleasent evening!
 U.I.M. World Championship OSY-400, U.I.M. World Championship GT-30, U.I.M. European Championship F-125, Estonian Championship II round GT-15
-Pit area is open til 23:00
+Pit area is open til 23:00, Night hours at 23:00
 --------------------------------------------------------------------------------
 
 July 19, 23:00
 --------------------------------------------------------------------------------
-Good night!
+Night hours
 U.I.M. World Championship OSY-400, U.I.M. World Championship GT-30, U.I.M. European Championship F-125, Estonian Championship II round GT-15
 Pit area is closed til 7:00 tomorrow
+--------------------------------------------------------------------------------
+
+July 20, 00:00
+--------------------------------------------------------------------------------
+Pleasant dreams... Zzz
+U.I.M. World Championship OSY-400, U.I.M. World Championship GT-30, U.I.M. European Championship F-125, Estonian Championship II round GT-15
+Pit area is closed til 7:00
 --------------------------------------------------------------------------------
 
 July 20, 07:00
@@ -257,21 +306,28 @@ July 20, 20:00
 --------------------------------------------------------------------------------
 Have a pleasent evening!
 U.I.M. World Championship OSY-400, U.I.M. World Championship GT-30, U.I.M. European Championship F-125, Estonian Championship II round GT-15
-Pit area is open til 21:00
+Pit area is open til 21:00, Dj Kat Sun at 21:00
 --------------------------------------------------------------------------------
 
 July 20, 21:00
 --------------------------------------------------------------------------------
-Have a pleasent evening!
+Dj Kat Sun
 U.I.M. World Championship OSY-400, U.I.M. World Championship GT-30, U.I.M. European Championship F-125, Estonian Championship II round GT-15
-Pit area is closed til 7:00 tomorrow
+Pit area is closed til 7:00 tomorrow, Night hours at 23:00
 --------------------------------------------------------------------------------
 
 July 20, 23:00
 --------------------------------------------------------------------------------
-Good night!
+Night hours
 U.I.M. World Championship OSY-400, U.I.M. World Championship GT-30, U.I.M. European Championship F-125, Estonian Championship II round GT-15
 Pit area is closed til 7:00 tomorrow
+--------------------------------------------------------------------------------
+
+July 21, 00:00
+--------------------------------------------------------------------------------
+Pleasant dreams... Zzz
+U.I.M. World Championship OSY-400, U.I.M. World Championship GT-30, U.I.M. European Championship F-125, Estonian Championship II round GT-15
+Pit area is closed til 7:00
 --------------------------------------------------------------------------------
 
 July 21, 07:00
@@ -448,5 +504,4 @@ Have a safe trip home!
 U.I.M. World Championship OSY-400, U.I.M. World Championship GT-30, U.I.M. European Championship F-125, Estonian Championship II round GT-15
 
 --------------------------------------------------------------------------------
-
 ```
